@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ScholarDesk logo">
+  <rect width="512" height="512" rx="112" fill="#0f766e"/>
+  <path d="M112 160c48-24 96-24 144 8v216c-48-32-96-32-144-8z" fill="#f8fafc"/>
+  <path d="M400 160c-48-24-96-24-144 8v216c48-32 96-32 144-8z" fill="#ccfbf1"/>
+  <path d="M256 168v216" stroke="#0f766e" stroke-width="16"/>
+  <path d="M336 120h56v120l-28-24-28 24z" fill="#f59e0b"/>
+  <path d="M150 220h68M150 268h68M150 316h48" stroke="#94a3b8" stroke-width="14" stroke-linecap="round"/>
+  <path d="M294 220h68M294 268h44" stroke="#5eead4" stroke-width="14" stroke-linecap="round"/>
+</svg>
