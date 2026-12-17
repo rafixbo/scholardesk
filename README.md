@@ -92,7 +92,9 @@ Download your platform build from
 [Releases](https://github.com/rafixbo/scholardesk/releases), verify it against
 `SHA256SUMS.txt`, and run it:
 
-- **Windows:** `ScholarDesk-1.0.0-x64.exe` (installer) or the portable build.
+- **Windows:** `ScholarDesk-1.0.0-x64.exe` (installer). A portable build
+  (`ScholarDesk-<version>-x64-portable.exe`) is produced from the next
+  release onward; v1.0.0 ships the installer only.
   SmartScreen may warn on first launch because builds are unsigned.
 - **macOS:** `ScholarDesk-1.0.0-arm64.dmg` (or `.zip`). First launch:
   right-click → Open (unsigned build).
